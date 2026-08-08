@@ -46,6 +46,7 @@ Good places to find articles and resources about learning and cognition
 - 💻 [Readwise - spaced repetition for book highlights](https://readwise.io/)
 - 💻 [Chessable - spaced repetition software focused on chess](https://www.chessable.com/)
 - 💻 [Mochi Cards](https://mochi.cards)
+- 💻 [Recordar Palabras - vocabulary-focused spaced repetition on the web and iPhone, with a free core flow and optional AI definitions](https://recordarpalabras.com/en)
 - 📚 [Description of a spaced repetition algorithm](https://github.com/open-spaced-repetition/fsrs4anki/wiki/The-Optimal-Retention)
 - 📚 [Strategies, Tips, and Tricks for Anki](https://senrigan.io/blog/everything-i-know-strategies-tips-and-tricks-for-spaced-repetition-anki)
 - 📚 [Did Ebbinghaus invent spaced repetition?](https://www.supermemo.com/en/blog/did-ebbinghaus-invent-spaced-repetition)
