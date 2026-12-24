@@ -56,6 +56,7 @@ Good places to find articles and resources about learning and cognition
 - 📚 [Augmenting Long-term Memory](http://augmentingcognition.com/ltm.html)
 - 📚 [Comparison between Anki and Supermemo](https://www.masterhowtolearn.com/2018-11-11-my-comparison-between-anki-and-supermemo/?utm_source=pocket_list)
 - 📚 [Spaced Repetition for Mathematics](https://cronokirby.com/posts/2021/02/spaced-repetition-for-mathematics)
+* [Word Atlas](https://github.com/designfuchen/word-atlas) - Open-source CC BY 4.0 dataset of 7,298 illustrated academic English words with a free web explorer and a 100% offline native Swift FSRS-6 spaced-repetition iOS companion.
   
 ### Incremental reading
 - 📚 [Incremental reading - introduction by SuperMemo](https://web.archive.org/web/20201109033710/https://www.supermemo.com/en/archives1990-2015/help/read)
